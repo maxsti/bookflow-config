@@ -1,0 +1,47 @@
+[
+  {
+    "id": "taglio-uomo",
+    "name": "Taglio uomo",
+    "description": "Consulenza, shampoo e styling finale",
+    "durationMinutes": 30,
+    "price": 20,
+    "icon": "cut-outline",
+    "active": true
+  },
+  {
+    "id": "taglio-donna",
+    "name": "Taglio donna",
+    "description": "Shampoo, taglio personalizzato e piega",
+    "durationMinutes": 60,
+    "price": 45,
+    "icon": "sparkles-outline",
+    "active": true
+  },
+  {
+    "id": "piega",
+    "name": "Piega",
+    "description": "Shampoo e piega professionale",
+    "durationMinutes": 40,
+    "price": 25,
+    "icon": "brush-outline",
+    "active": true
+  },
+  {
+    "id": "colore",
+    "name": "Colore",
+    "description": "Colore completo e trattamento protettivo",
+    "durationMinutes": 90,
+    "price": 55,
+    "icon": "color-palette-outline",
+    "active": true
+  },
+  {
+    "id": "barba",
+    "name": "Barba",
+    "description": "Rifinitura barba e trattamento caldo",
+    "durationMinutes": 20,
+    "price": 12,
+    "icon": "person-outline",
+    "active": true
+  }
+]

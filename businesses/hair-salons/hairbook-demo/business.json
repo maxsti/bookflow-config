@@ -1,0 +1,12 @@
+{
+  "id": "hairbook-demo",
+  "businessType": "hair-salon",
+  "name": "HairBook Studio",
+  "description": "Salone specializzato in tagli, colore e trattamenti personalizzati per uomo e donna.",
+  "address": "Via Roma 24, Cosenza",
+  "latitude": 39.2983,
+  "longitude": 16.2531,
+  "phone": "+390984000000",
+  "coverImage": "images/cover.webp",
+  "configurationVersion": 1
+}

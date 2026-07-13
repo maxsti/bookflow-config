@@ -1,0 +1,14 @@
+[
+  {
+    "id": "cabina-viso",
+    "name": "Cabina trattamenti viso",
+    "resourceType": "room",
+    "active": true
+  },
+  {
+    "id": "cabina-corpo",
+    "name": "Cabina trattamenti corpo",
+    "resourceType": "room",
+    "active": true
+  }
+]

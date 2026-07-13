@@ -1,0 +1,24 @@
+[
+  {
+    "id": "marco",
+    "name": "Marco",
+    "role": "Hair stylist",
+    "serviceIds": [
+      "taglio-uomo",
+      "taglio-donna",
+      "piega",
+      "colore"
+    ],
+    "active": true
+  },
+  {
+    "id": "luca",
+    "name": "Luca",
+    "role": "Barber",
+    "serviceIds": [
+      "taglio-uomo",
+      "barba"
+    ],
+    "active": true
+  }
+]

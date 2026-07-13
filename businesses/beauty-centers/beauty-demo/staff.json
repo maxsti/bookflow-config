@@ -1,0 +1,13 @@
+[
+  {
+    "id": "anna",
+    "name": "Anna",
+    "role": "Estetista",
+    "serviceIds": [
+      "pulizia-viso",
+      "massaggio-relax",
+      "epilazione-gambe"
+    ],
+    "active": true
+  }
+]

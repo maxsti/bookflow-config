@@ -1,0 +1,12 @@
+{
+  "id": "beauty-demo",
+  "businessType": "beauty-center",
+  "name": "Beauty Demo",
+  "description": "Centro estetico specializzato in trattamenti viso, corpo ed epilazione.",
+  "address": "Via degli Ulivi 10, Cosenza",
+  "latitude": 39.2983,
+  "longitude": 16.2531,
+  "phone": "+390984000001",
+  "coverImage": "images/cover.webp",
+  "configurationVersion": 1
+}

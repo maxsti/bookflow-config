@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pulizia-viso",
+    "name": "Pulizia viso",
+    "description": "Trattamento completo per la pulizia e l'idratazione del viso",
+    "durationMinutes": 60,
+    "price": 45,
+    "icon": "sparkles-outline",
+    "requiredResourceIds": [
+      "cabina-viso"
+    ],
+    "active": true
+  },
+  {
+    "id": "massaggio-relax",
+    "name": "Massaggio relax",
+    "description": "Massaggio rilassante total body",
+    "durationMinutes": 50,
+    "price": 55,
+    "icon": "body-outline",
+    "requiredResourceIds": [
+      "cabina-corpo"
+    ],
+    "active": true
+  },
+  {
+    "id": "epilazione-gambe",
+    "name": "Epilazione gambe",
+    "description": "Trattamento professionale di epilazione",
+    "durationMinutes": 45,
+    "price": 35,
+    "icon": "leaf-outline",
+    "requiredResourceIds": [
+      "cabina-corpo"
+    ],
+    "active": true
+  }
+]
